@@ -1,0 +1,17 @@
+{
+  "bookCode" : "L3",
+  "cardType" : "实操诊断卡",
+  "lessonsRangeStr" : "11–13",
+  "maxTotalLessons" : 13,
+  "minTotalLessons" : 11,
+  "newLessons" : 9,
+  "outPath" : "samples/实操诊断卡_林一凡.png",
+  "reviewLessonsMax" : 4,
+  "reviewLessonsMin" : 2,
+  "memberName" : "林一凡",
+  "testDate" : "2026.12.05",
+  "totalWords" : 1740,
+  "trialMinutesNumeric" : 12,
+  "updatedAt" : "2026-12-11T09:25:41Z",
+  "wordsPerLesson" : 196
+}

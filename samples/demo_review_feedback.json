@@ -1,0 +1,18 @@
+{
+  "memberName": "周明远",
+  "grade": "进阶档 · 数据分析",
+  "isoDate": "2026-12-06",
+  "duration": "17:00–18:40 (1.5h)",
+  "courseName": "L2-工作流实战阶段复盘课",
+  "reviewWords": 320,
+  "statusBadge": "✓ 准时参训 · 全程实操专注高效",
+  "metrics": [
+    {"label": "M15-M20 节点补测", "correct": 92, "total": 95},
+    {"label": "Prompt 拆解复筛", "correct": 248, "total": 320},
+    {"label": "异常分支盲测", "correct": 58, "total": 72}
+  ],
+  "obsGood": "补齐 M15-M20 自动化节点测试通过率 96.8%；排查出的异常分支经当堂重构后，二次盲测响应明显加快。",
+  "obsWarn": "多表聚合关联时的空值兜底逻辑仍偶有遗漏，需在日常工作流复盘中继续固化检查清单。",
+  "obsPlan": "下周维持每周 2 次阶段复盘节奏，集中突破多 Agent 协同路由与异常处理。",
+  "footerText": "AI-Ops Camp · 华东分部（阶段复盘专项跟进）"
+}
